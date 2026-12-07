@@ -1,0 +1,44 @@
+&General
+	Para_Tag    = True
+    Debug_Tag   = False
+	Num_Cores   = 30
+	Map_Tag     = reg_06min_china
+	Map_Dir     = /hydata01/lianghb21/ReservoirCDRD/bldCaMaFlood/map/reg_06min_china/
+    Save_Dir    = /hydata01/lianghb21/ReservoirCDRD/scriptreview/result/CaMa_Flood_Reservoir/CRAD/
+/
+
+
+&dam_basicInfo
+	Min_Error   = 0.1   
+	Min_Uparea  = 0
+	GRanD_If    = /hydata01/lianghb21/ReservoirCDRD/scriptreview/result/CaMa_Flood_Reservoir/CRAD/CRADInfo.csv
+/
+
+&dam_discharge
+    Start_Year  = 1981
+    End_Year    = 2010
+    Period_Year = 100
+    Max_Days    = 1
+    Qf1         = 0.5
+    Qf2         = 1.5
+    Sim_Dir     = /hydata01/lianghb21/ReservoirCDRD/output/CaMa_Flood_Discharge/
+/
+
+&dam_storage
+	Pc_Fld      = 85     
+	Pc_Nor      = 45    
+	Pc_Con      = 10
+/
+
+&dam_wuse
+	Min_Area = 0.1
+    Same_resolution = True
+	Lon_res = 0.1
+    Lat_res = 0.1
+	Dem_Dir = /shr03/CoLMrawdata/elevation.nc
+	River_Dir = /hydata01/lianghb21/ReservoirCDRD/data/Shapefile/china_tertiary_basin.tif
+	Irrigarea_Dir = /hydata01/lianghb21/ReservoirCDRD/scriptv5/output/CIrrMap250/CIrrMap250_Climate_0p1.nc
+
+
+
+
